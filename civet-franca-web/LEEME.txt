@@ -1,0 +1,29 @@
+WEB DE CIVET FRANCA (VISTA PREVIA)
+
+CÓMO PUBLICARLA GRATIS EN CLOUDFLARE PAGES
+1. Descomprimí el .zip en la computadora.
+2. Entrá a dash.cloudflare.com y creá un proyecto de Pages con la opción de subir archivos.
+3. Poné de nombre: civet-franca-demo
+4. Subí la carpeta completa y publicá.
+5. Abrí el enlace en el celular y probá el botón de WhatsApp.
+
+Si ese nombre está ocupado, elegí otro y reemplazá "civet-franca-demo.pages.dev"
+en los cinco archivos .html. Esa dirección es la que muestra la imagen al compartir el enlace.
+
+CUANDO LA CLÍNICA LA APRUEBE
+1. Quitá el bloque <div class="aviso"> de los cinco .html.
+2. Quitá la línea <meta name="robots" content="noindex, nofollow"> de los cinco .html.
+3. En robots.txt cambiá "Disallow: /" por "Allow: /".
+4. Reemplazá la dirección de prueba por el dominio definitivo.
+5. Corregí el horario de sábado.
+
+FORMULARIO
+Ya funciona: abre WhatsApp con el mensaje armado.
+Para recibir las consultas por correo, sacá una clave gratis en web3forms.com
+con el correo de la clínica y pegala en la primera línea de código de app.js.
+
+CONFIRMAR CON LA CLÍNICA ANTES DE PUBLICAR
+Horario de sábado y feriados. Atención de urgencias. Profesionales y matrículas.
+Servicios: cardiología, domicilio, traslado, peluquería, pet shop, farmacia, cirugía e internación.
+Banco de sangre: beneficios para donantes. Puntaje de Google. Textos médicos.
+Permiso para usar el logo y las fotos.
