@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infinite Gimnasio | Musculación y clases en Santa Fe</title>
+  <meta name="description" content="Dos sedes en Santa Fe capital. Musculación, funcional, GAP, boxeo, HIIT y stretching. Primera clase gratis.">
+  <!-- Vista previa: quitar esta línea cuando el gimnasio apruebe la web -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Infinite Gimnasio | Musculación y clases en Santa Fe">
+  <meta property="og:description" content="Dos sedes en Santa Fe capital. Musculación, funcional, GAP, boxeo, HIIT y stretching. Primera clase gratis.">
+  <meta property="og:url" content="https://infinite-gimnasio-demo.pages.dev/">
+  <meta property="og:image" content="https://infinite-gimnasio-demo.pages.dev/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logos/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="logos/icono-180.png">
+  <link rel="preload" href="fotos/portada-sala.webp" as="image">
+  <link rel="preload" href="fuentes/Outfit-Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+  <!-- Intro: una vez por visita, nunca con "reducir movimiento". Se saltea tocando, haciendo scroll o con cualquier tecla. -->
+  <script>
+    (function () {
+      var d = document.documentElement, listo = false;
+      try {
+        if (matchMedia("(prefers-reduced-motion: reduce)").matches || sessionStorage.getItem("intro")) return;
+        sessionStorage.setItem("intro", "1");
+      } catch (e) { return; }
+      d.classList.add("con-intro");
+      function salir() {
+        if (listo) return;
+        listo = true;
+        d.classList.add("intro-sale");
+        setTimeout(function () { d.classList.remove("con-intro", "intro-sale"); }, 750);
+      }
+      setTimeout(salir, 2400);
+      ["click", "keydown", "wheel", "touchstart"].forEach(function (ev) { addEventListener(ev, salir, { passive: true }); });
+    })();
+  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ExerciseGym", "name": "Infinite Gimnasio", "image": "https://infinite-gimnasio-demo.pages.dev/compartir.jpg", "url": "https://infinite-gimnasio-demo.pages.dev/", "telephone": "+54 9 342 521-5873", "address": {"@type": "PostalAddress", "streetAddress": "Rivadavia 2771", "addressLocality": "Santa Fe", "addressRegion": "Santa Fe", "addressCountry": "AR"}, "geo": {"@type": "GeoCoordinates", "latitude": -31.644075, "longitude": -60.703623}, "hasMap": "https://www.google.com/maps/search/?api=1&query=Gimnasio%20Infinite%20Rivadavia%202771%20Santa%20Fe", "sameAs": ["https://www.instagram.com/infinite.gimnasio/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "06:30", "closes": "21:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "11:00", "closes": "15:00"}]}, {"@type": "ExerciseGym", "name": "Infinite Training", "image": "https://infinite-gimnasio-demo.pages.dev/compartir.jpg", "url": "https://infinite-gimnasio-demo.pages.dev/", "telephone": "+54 9 342 521-5873", "address": {"@type": "PostalAddress", "streetAddress": "Irigoyen Freyre 2478", "addressLocality": "Santa Fe", "addressRegion": "Santa Fe", "addressCountry": "AR"}, "geo": {"@type": "GeoCoordinates", "latitude": -31.643511, "longitude": -60.704482}, "hasMap": "https://www.google.com/maps/search/?api=1&query=Infinite%20Training%20Irigoyen%20Freyre%202478%20Santa%20Fe", "sameAs": ["https://www.instagram.com/infinite.gimnasio/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "22:00"}]}]}</script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-iso"><i class="intro-grande"></i><i class="intro-chica"></i></div>
+    <p class="intro-marca">INFINITE</p>
+    <p class="intro-sub">Gimnasio · Santa Fe</p>
+  </div>
+
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <!-- Vista previa: quitar esta línea cuando el gimnasio apruebe la web -->
+  <p class="aviso">Vista previa exclusiva para Infinite Gimnasio</p>
+
+  <header class="cabecera">
+    <div class="cabecera-fila">
+      <a class="marca" href="#contenido"><img src="logos/infinite-blanco.png" width="462" height="100" alt="Infinite, ir al inicio"></a>
+      <nav class="enlaces" aria-label="Principal">
+        <a href="#sedes">Sedes</a><a href="#clases">Clases</a><a href="#horarios">Horarios</a><a href="#contacto">Contacto</a>
+        <a class="boton boton-blanco boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservá tu clase gratis</a>
+      </nav>
+      <details class="menu">
+        <summary>Menú <i></i></summary>
+        <ul>
+          <li><a href="#sedes">Sedes</a></li><li><a href="#clases">Clases</a></li><li><a href="#horarios">Horarios</a></li><li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="portada">
+      <div class="portada-fila">
+        <div class="iso">
+          <a class="esfera esfera-chica" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener" aria-label="Primera clase gratis: reservala por WhatsApp"><span aria-hidden="true">Primera<br>clase<br>gratis</span></a>
+          <div class="esfera esfera-grande">
+            <img src="fotos/portada-sala.webp" width="879" height="879" alt="Gente entrenando en la sala de musculación de Infinite" fetchpriority="high">
+            <div class="cruce"></div>
+          </div>
+        </div>
+        <div class="portada-texto">
+          <h1><span>Entrená</span> <span>a tu ritmo.</span></h1>
+          <p>Dos sedes en Santa Fe. Tu primera clase es gratis.</p>
+          <div class="acciones" data-sin-fijo>
+            <a class="boton boton-blanco" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservá tu clase gratis</a>
+            <a class="boton boton-linea" href="#horarios">Ver horarios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion claro" id="sedes">
+      <h2>Dos espacios, una misma comunidad.</h2>
+      <p class="bajada">Una sede para musculación y otra para clases, a la vuelta de la esquina: 130 metros entre puerta y puerta.</p>
+      <div class="sedes">
+        <article class="sede sede-musculacion">
+          <div class="sede-foto"><img src="fotos/sede-musculacion.webp" width="879" height="660" loading="lazy" alt="Frente de la sede Musculación de noche, con el cartel de Infinite iluminado"></div>
+          <div class="sede-datos">
+            <h3>Musculación</h3>
+            <p>Sala equipada y profes que te acompañan. Vos elegís cuándo entrenar.</p>
+            <dl>
+              <div><dt>Dirección</dt><dd>Rivadavia 2771</dd></div>
+              <div><dt>Lunes a viernes</dt><dd>6:30 a 21:30</dd></div>
+              <div><dt>Sábados</dt><dd>11 a 15</dd></div>
+              <div><dt>Domingos</dt><dd>Cerrado</dd></div>
+            </dl>
+            <p class="estado" data-estado="musculacion" hidden></p>
+            <div class="acciones">
+              <a class="boton boton-blanco" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20la%20sala%20de%20musculaci%C3%B3n." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar</a>
+              <a class="boton boton-linea" href="https://www.google.com/maps/dir/?api=1&amp;destination=Gimnasio%20Infinite%2C%20Rivadavia%202771%2C%20Santa%20Fe%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a>
+            </div>
+          </div>
+        </article>
+        <article class="sede sede-training">
+          <div class="sede-foto"><img src="fotos/sede-training.webp" width="879" height="1171" loading="lazy" alt="Barra cargada con un disco, lista para entrenar"></div>
+          <div class="sede-datos">
+            <h3>Training</h3>
+            <p>Rutinas personalizadas de 7 a 12 y clases grupales hasta las 22.</p>
+            <dl>
+              <div><dt>Dirección</dt><dd>Irigoyen Freyre 2478</dd></div>
+              <div><dt>Lunes a viernes</dt><dd>7 a 22</dd></div>
+              <div><dt>Sábados</dt><dd>Cerrado</dd></div>
+              <div><dt>Domingos</dt><dd>Cerrado</dd></div>
+            </dl>
+            <p class="estado" data-estado="training" hidden></p>
+            <div class="acciones">
+              <a class="boton boton-negro" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservá tu clase gratis</a>
+              <a class="boton boton-linea" href="https://www.google.com/maps/dir/?api=1&amp;destination=Infinite%20Training%2C%20Irigoyen%20Freyre%202478%2C%20Santa%20Fe%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a>
+            </div>
+          </div>
+          <p class="puente"><b>2 min</b> a pie</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion" id="clases">
+      <div class="clases">
+        <div class="clases-foto"><img src="fotos/mancuernas.webp" width="879" height="1099" loading="lazy" alt="Mancuernas hexagonales en el piso de Infinite"></div>
+        <div>
+          <h2>Encontrá tu clase.</h2>
+          <ul class="lista-clases">
+          <li class="clase">
+            <h3>Musculación</h3>
+            <p>Sala equipada y profes que te acompañan. Vos elegís cuándo entrenar.</p>
+            <p class="cuando"><span>Lunes a viernes, de 6:30 a 21:30</span><span>Sábados, de 11 a 15</span></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20la%20sala%20de%20musculaci%C3%B3n." target="_blank" rel="noopener">Consultar</a>
+          </li>
+          <li class="clase">
+            <h3>Funcional</h3>
+            <p>Fuerza, movilidad y resistencia en una sola clase.</p>
+            <p class="cuando"><a href="#horarios" data-ver="Funcional"><span>Lunes a viernes a las 12</span><span>Lunes, miércoles y viernes a las 14, 18 y 19</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20Funcional." target="_blank" rel="noopener">Probar<span class="solo-lector"> Funcional</span></a>
+          </li>
+          <li class="clase">
+            <h3>GAP</h3>
+            <p>Glúteos, abdominales y piernas. No necesitás experiencia.</p>
+            <p class="cuando"><a href="#horarios" data-ver="GAP"><span>Lunes, miércoles y viernes a las 13 y 16</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20GAP." target="_blank" rel="noopener">Probar<span class="solo-lector"> GAP</span></a>
+          </li>
+          <li class="clase">
+            <h3>Boxeo</h3>
+            <p>Clase mixta con todos los elementos incluidos. No hace falta saber boxear.</p>
+            <p class="cuando"><a href="#horarios" data-ver="Boxeo"><span>Martes y jueves a las 14 y 15</span><span>Lunes, miércoles y viernes a las 20</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20Boxeo." target="_blank" rel="noopener">Probar<span class="solo-lector"> Boxeo</span></a>
+          </li>
+          <li class="clase">
+            <h3>HIIT Training</h3>
+            <p>Intensidad máxima en poco tiempo.</p>
+            <p class="cuando"><a href="#horarios" data-ver="HIIT Training"><span>Martes y jueves a las 21</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20HIIT%20Training." target="_blank" rel="noopener">Probar<span class="solo-lector"> HIIT Training</span></a>
+          </li>
+          <li class="clase">
+            <h3>Stretching</h3>
+            <p>Movilidad, flexibilidad y conciencia corporal para aflojar el cuerpo.</p>
+            <p class="cuando"><a href="#horarios" data-ver="Stretching"><span>Lunes, miércoles y viernes a las 17</span><span>Martes y jueves a las 19 y 20</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20Stretching." target="_blank" rel="noopener">Probar<span class="solo-lector"> Stretching</span></a>
+          </li>
+          <li class="clase">
+            <h3>Ritmos Latinos</h3>
+            <p>Entrenamiento con coreografías y música latina. Te movés, te divertís y ni te das cuenta de que estás entrenando.</p>
+            <p class="cuando"><a href="#horarios" data-ver="Ritmos Latinos"><span>Martes y jueves a las 13</span><span>Lunes, miércoles y viernes a las 15</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20Ritmos%20Latinos." target="_blank" rel="noopener">Probar<span class="solo-lector"> Ritmos Latinos</span></a>
+          </li>
+          <li class="clase">
+            <h3>Combat Training</h3>
+            <p>Golpes, patadas y trabajo físico de alta intensidad, inspirado en los deportes de combate.</p>
+            <p class="cuando"><a href="#horarios" data-ver="Combat Training"><span>Lunes, miércoles y viernes a las 21</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20Combat%20Training." target="_blank" rel="noopener">Probar<span class="solo-lector"> Combat Training</span></a>
+          </li>
+          <li class="clase">
+            <h3>Express Training</h3>
+            <p>Entrenás cuando podés, sin depender de un horario fijo.</p>
+            <p class="cuando"><a href="#horarios" data-ver="Express Training"><span>Martes y jueves, de 16 a 19</span></a></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%20de%20Express%20Training." target="_blank" rel="noopener">Probar<span class="solo-lector"> Express Training</span></a>
+          </li>
+          <li class="clase">
+            <h3>Entrenamiento personalizado</h3>
+            <p>Rutinas a medida en la sede Training.</p>
+            <p class="cuando"><span>Lunes a viernes, de 7 a 12</span></p>
+            <a class="boton boton-linea boton-chico" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20el%20entrenamiento%20personalizado." target="_blank" rel="noopener">Consultar</a>
+          </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion claro" id="horarios">
+      <h2>Elegí cuándo entrenar.</h2>
+      <p class="bajada">Estas son las clases de la sede Training, en Irigoyen Freyre 2478.</p>
+      <div class="filtros">
+        <div class="filtro" role="group" aria-labelledby="f-clase">
+          <p id="f-clase">Clase</p>
+          <div class="opciones">
+            <button class="opcion" type="button" data-filtro="clase" value="" aria-pressed="true">Todas</button>
+            <button class="opcion" type="button" data-filtro="clase" value="Funcional" aria-pressed="false" data-cuando="lunes a viernes a las 12; lunes, miércoles y viernes a las 14, 18 y 19.">Funcional</button>
+            <button class="opcion" type="button" data-filtro="clase" value="GAP" aria-pressed="false" data-cuando="lunes, miércoles y viernes a las 13 y 16.">GAP</button>
+            <button class="opcion" type="button" data-filtro="clase" value="Boxeo" aria-pressed="false" data-cuando="martes y jueves a las 14 y 15; lunes, miércoles y viernes a las 20.">Boxeo</button>
+            <button class="opcion" type="button" data-filtro="clase" value="HIIT Training" aria-pressed="false" data-cuando="martes y jueves a las 21.">HIIT Training</button>
+            <button class="opcion" type="button" data-filtro="clase" value="Stretching" aria-pressed="false" data-cuando="lunes, miércoles y viernes a las 17; martes y jueves a las 19 y 20.">Stretching</button>
+            <button class="opcion" type="button" data-filtro="clase" value="Ritmos Latinos" aria-pressed="false" data-cuando="martes y jueves a las 13; lunes, miércoles y viernes a las 15.">Ritmos Latinos</button>
+            <button class="opcion" type="button" data-filtro="clase" value="Combat Training" aria-pressed="false" data-cuando="lunes, miércoles y viernes a las 21.">Combat Training</button>
+            <button class="opcion" type="button" data-filtro="clase" value="Express Training" aria-pressed="false" data-cuando="martes y jueves, de 16 a 19.">Express Training</button>
+            <button class="opcion" type="button" data-filtro="clase" value="Rutinas personalizadas" aria-pressed="false" data-cuando="lunes a viernes, de 7 a 12.">Rutinas personalizadas</button>
+          </div>
+        </div>
+        <div class="filtro" role="group" aria-labelledby="f-dia">
+          <p id="f-dia">Día</p>
+          <div class="opciones">
+            <button class="opcion opcion-semana" type="button" data-filtro="dia" value="todos" aria-pressed="true">Toda la semana</button>
+            <button class="opcion" type="button" data-filtro="dia" value="0" aria-pressed="false">Lunes</button>
+            <button class="opcion" type="button" data-filtro="dia" value="1" aria-pressed="false">Martes</button>
+            <button class="opcion" type="button" data-filtro="dia" value="2" aria-pressed="false">Miércoles</button>
+            <button class="opcion" type="button" data-filtro="dia" value="3" aria-pressed="false">Jueves</button>
+            <button class="opcion" type="button" data-filtro="dia" value="4" aria-pressed="false">Viernes</button>
+          </div>
+        </div>
+      </div>
+      <p class="resumen" aria-live="polite">Tocá una clase para reservarla por WhatsApp.</p>
+      <div class="grilla-marco" tabindex="0" role="region" aria-label="Grilla de clases">
+        <table class="grilla" data-dia="todos">
+          <thead>
+              <tr>
+                <th scope="col">Hora</th><th scope="col" data-d="0">Lunes</th><th scope="col" data-d="1">Martes</th><th scope="col" data-d="2">Miércoles</th><th scope="col" data-d="3">Jueves</th><th scope="col" data-d="4">Viernes</th>
+              </tr>
+          </thead>
+          <tbody>
+              <tr>
+                <th scope="row">7 a 12</th>
+                <td data-d="0" data-clase="Rutinas personalizadas" data-desde="420" data-hasta="720"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20las%20rutinas%20personalizadas%2C%20lunes%20de%207%20a%2012." target="_blank" rel="noopener"><span>Rutinas personalizadas</span></a></td>
+                <td data-d="1" data-clase="Rutinas personalizadas" data-desde="420" data-hasta="720"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20las%20rutinas%20personalizadas%2C%20martes%20de%207%20a%2012." target="_blank" rel="noopener"><span>Rutinas personalizadas</span></a></td>
+                <td data-d="2" data-clase="Rutinas personalizadas" data-desde="420" data-hasta="720"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20las%20rutinas%20personalizadas%2C%20mi%C3%A9rcoles%20de%207%20a%2012." target="_blank" rel="noopener"><span>Rutinas personalizadas</span></a></td>
+                <td data-d="3" data-clase="Rutinas personalizadas" data-desde="420" data-hasta="720"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20las%20rutinas%20personalizadas%2C%20jueves%20de%207%20a%2012." target="_blank" rel="noopener"><span>Rutinas personalizadas</span></a></td>
+                <td data-d="4" data-clase="Rutinas personalizadas" data-desde="420" data-hasta="720"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20consultar%20por%20las%20rutinas%20personalizadas%2C%20viernes%20de%207%20a%2012." target="_blank" rel="noopener"><span>Rutinas personalizadas</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">12 h</th>
+                <td data-d="0" data-clase="Funcional" data-desde="720" data-hasta="780"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20lunes%20a%20las%2012." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="1" data-clase="Funcional" data-desde="720" data-hasta="780"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20martes%20a%20las%2012." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="2" data-clase="Funcional" data-desde="720" data-hasta="780"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20mi%C3%A9rcoles%20a%20las%2012." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="3" data-clase="Funcional" data-desde="720" data-hasta="780"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20jueves%20a%20las%2012." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="4" data-clase="Funcional" data-desde="720" data-hasta="780"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20viernes%20a%20las%2012." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">13 h</th>
+                <td data-d="0" data-clase="GAP" data-desde="780" data-hasta="840"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20GAP%2C%20lunes%20a%20las%2013." target="_blank" rel="noopener"><span>GAP</span></a></td>
+                <td data-d="1" data-clase="Ritmos Latinos" data-desde="780" data-hasta="840"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Ritmos%20Latinos%2C%20martes%20a%20las%2013." target="_blank" rel="noopener"><span>Ritmos Latinos</span></a></td>
+                <td data-d="2" data-clase="GAP" data-desde="780" data-hasta="840"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20GAP%2C%20mi%C3%A9rcoles%20a%20las%2013." target="_blank" rel="noopener"><span>GAP</span></a></td>
+                <td data-d="3" data-clase="Ritmos Latinos" data-desde="780" data-hasta="840"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Ritmos%20Latinos%2C%20jueves%20a%20las%2013." target="_blank" rel="noopener"><span>Ritmos Latinos</span></a></td>
+                <td data-d="4" data-clase="GAP" data-desde="780" data-hasta="840"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20GAP%2C%20viernes%20a%20las%2013." target="_blank" rel="noopener"><span>GAP</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">14 h</th>
+                <td data-d="0" data-clase="Funcional" data-desde="840" data-hasta="900"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20lunes%20a%20las%2014." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="1" data-clase="Boxeo" data-desde="840" data-hasta="900"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Boxeo%2C%20martes%20a%20las%2014." target="_blank" rel="noopener"><span>Boxeo</span></a></td>
+                <td data-d="2" data-clase="Funcional" data-desde="840" data-hasta="900"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20mi%C3%A9rcoles%20a%20las%2014." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="3" data-clase="Boxeo" data-desde="840" data-hasta="900"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Boxeo%2C%20jueves%20a%20las%2014." target="_blank" rel="noopener"><span>Boxeo</span></a></td>
+                <td data-d="4" data-clase="Funcional" data-desde="840" data-hasta="900"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20viernes%20a%20las%2014." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">15 h</th>
+                <td data-d="0" data-clase="Ritmos Latinos" data-desde="900" data-hasta="960"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Ritmos%20Latinos%2C%20lunes%20a%20las%2015." target="_blank" rel="noopener"><span>Ritmos Latinos</span></a></td>
+                <td data-d="1" data-clase="Boxeo" data-desde="900" data-hasta="960"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Boxeo%2C%20martes%20a%20las%2015." target="_blank" rel="noopener"><span>Boxeo</span></a></td>
+                <td data-d="2" data-clase="Ritmos Latinos" data-desde="900" data-hasta="960"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Ritmos%20Latinos%2C%20mi%C3%A9rcoles%20a%20las%2015." target="_blank" rel="noopener"><span>Ritmos Latinos</span></a></td>
+                <td data-d="3" data-clase="Boxeo" data-desde="900" data-hasta="960"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Boxeo%2C%20jueves%20a%20las%2015." target="_blank" rel="noopener"><span>Boxeo</span></a></td>
+                <td data-d="4" data-clase="Ritmos Latinos" data-desde="900" data-hasta="960"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Ritmos%20Latinos%2C%20viernes%20a%20las%2015." target="_blank" rel="noopener"><span>Ritmos Latinos</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">16 h</th>
+                <td data-d="0" data-clase="GAP" data-desde="960" data-hasta="1020"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20GAP%2C%20lunes%20a%20las%2016." target="_blank" rel="noopener"><span>GAP</span></a></td>
+                <td data-d="1" data-clase="Express Training" data-desde="960" data-hasta="1020"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Express%20Training%2C%20martes%20a%20las%2016." target="_blank" rel="noopener"><span>Express Training</span></a></td>
+                <td data-d="2" data-clase="GAP" data-desde="960" data-hasta="1020"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20GAP%2C%20mi%C3%A9rcoles%20a%20las%2016." target="_blank" rel="noopener"><span>GAP</span></a></td>
+                <td data-d="3" data-clase="Express Training" data-desde="960" data-hasta="1020"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Express%20Training%2C%20jueves%20a%20las%2016." target="_blank" rel="noopener"><span>Express Training</span></a></td>
+                <td data-d="4" data-clase="GAP" data-desde="960" data-hasta="1020"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20GAP%2C%20viernes%20a%20las%2016." target="_blank" rel="noopener"><span>GAP</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">17 h</th>
+                <td data-d="0" data-clase="Stretching" data-desde="1020" data-hasta="1080"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Stretching%2C%20lunes%20a%20las%2017." target="_blank" rel="noopener"><span>Stretching</span></a></td>
+                <td data-d="1" data-clase="Express Training" data-desde="1020" data-hasta="1080"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Express%20Training%2C%20martes%20a%20las%2017." target="_blank" rel="noopener"><span>Express Training</span></a></td>
+                <td data-d="2" data-clase="Stretching" data-desde="1020" data-hasta="1080"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Stretching%2C%20mi%C3%A9rcoles%20a%20las%2017." target="_blank" rel="noopener"><span>Stretching</span></a></td>
+                <td data-d="3" data-clase="Express Training" data-desde="1020" data-hasta="1080"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Express%20Training%2C%20jueves%20a%20las%2017." target="_blank" rel="noopener"><span>Express Training</span></a></td>
+                <td data-d="4" data-clase="Stretching" data-desde="1020" data-hasta="1080"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Stretching%2C%20viernes%20a%20las%2017." target="_blank" rel="noopener"><span>Stretching</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">18 h</th>
+                <td data-d="0" data-clase="Funcional" data-desde="1080" data-hasta="1140"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20lunes%20a%20las%2018." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="1" data-clase="Express Training" data-desde="1080" data-hasta="1140"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Express%20Training%2C%20martes%20a%20las%2018." target="_blank" rel="noopener"><span>Express Training</span></a></td>
+                <td data-d="2" data-clase="Funcional" data-desde="1080" data-hasta="1140"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20mi%C3%A9rcoles%20a%20las%2018." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="3" data-clase="Express Training" data-desde="1080" data-hasta="1140"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Express%20Training%2C%20jueves%20a%20las%2018." target="_blank" rel="noopener"><span>Express Training</span></a></td>
+                <td data-d="4" data-clase="Funcional" data-desde="1080" data-hasta="1140"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20viernes%20a%20las%2018." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">19 h</th>
+                <td data-d="0" data-clase="Funcional" data-desde="1140" data-hasta="1200"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20lunes%20a%20las%2019." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="1" data-clase="Stretching" data-desde="1140" data-hasta="1200"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Stretching%2C%20martes%20a%20las%2019." target="_blank" rel="noopener"><span>Stretching</span></a></td>
+                <td data-d="2" data-clase="Funcional" data-desde="1140" data-hasta="1200"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20mi%C3%A9rcoles%20a%20las%2019." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+                <td data-d="3" data-clase="Stretching" data-desde="1140" data-hasta="1200"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Stretching%2C%20jueves%20a%20las%2019." target="_blank" rel="noopener"><span>Stretching</span></a></td>
+                <td data-d="4" data-clase="Funcional" data-desde="1140" data-hasta="1200"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Funcional%2C%20viernes%20a%20las%2019." target="_blank" rel="noopener"><span>Funcional</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">20 h</th>
+                <td data-d="0" data-clase="Boxeo" data-desde="1200" data-hasta="1260"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Boxeo%2C%20lunes%20a%20las%2020." target="_blank" rel="noopener"><span>Boxeo</span></a></td>
+                <td data-d="1" data-clase="Stretching" data-desde="1200" data-hasta="1260"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Stretching%2C%20martes%20a%20las%2020." target="_blank" rel="noopener"><span>Stretching</span></a></td>
+                <td data-d="2" data-clase="Boxeo" data-desde="1200" data-hasta="1260"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Boxeo%2C%20mi%C3%A9rcoles%20a%20las%2020." target="_blank" rel="noopener"><span>Boxeo</span></a></td>
+                <td data-d="3" data-clase="Stretching" data-desde="1200" data-hasta="1260"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Stretching%2C%20jueves%20a%20las%2020." target="_blank" rel="noopener"><span>Stretching</span></a></td>
+                <td data-d="4" data-clase="Boxeo" data-desde="1200" data-hasta="1260"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Boxeo%2C%20viernes%20a%20las%2020." target="_blank" rel="noopener"><span>Boxeo</span></a></td>
+              </tr>
+              <tr>
+                <th scope="row">21 h</th>
+                <td data-d="0" data-clase="Combat Training" data-desde="1260" data-hasta="1320"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Combat%20Training%2C%20lunes%20a%20las%2021." target="_blank" rel="noopener"><span>Combat Training</span></a></td>
+                <td data-d="1" data-clase="HIIT Training" data-desde="1260" data-hasta="1320"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20HIIT%20Training%2C%20martes%20a%20las%2021." target="_blank" rel="noopener"><span>HIIT Training</span></a></td>
+                <td data-d="2" data-clase="Combat Training" data-desde="1260" data-hasta="1320"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Combat%20Training%2C%20mi%C3%A9rcoles%20a%20las%2021." target="_blank" rel="noopener"><span>Combat Training</span></a></td>
+                <td data-d="3" data-clase="HIIT Training" data-desde="1260" data-hasta="1320"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20HIIT%20Training%2C%20jueves%20a%20las%2021." target="_blank" rel="noopener"><span>HIIT Training</span></a></td>
+                <td data-d="4" data-clase="Combat Training" data-desde="1260" data-hasta="1320"><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis%3A%20Combat%20Training%2C%20viernes%20a%20las%2021." target="_blank" rel="noopener"><span>Combat Training</span></a></td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">La grilla puede tener cambios. Al reservar te confirmamos el horario.</p>
+    </section>
+
+    <section class="seccion claro seguido">
+      <div class="comodo">
+        <div class="comodo-foto"><img src="fotos/discos-y-botella.webp" width="879" height="1562" loading="lazy" alt="Discos y una botella con el logo de Infinite sobre el césped sintético"></div>
+        <div>
+          <h2>Vení cómodo, salí mejor.</h2>
+          <ul class="servicios">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h10"/><path d="M9 4v16"/><path d="m3 9 3 3-3 3"/><path d="M12 6 9 9 6 6"/><path d="m6 18 3-3 1.5 1.5"/><path d="M20 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg>Climatizado todo el año</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z"/></svg>Vestuarios</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 4 2.5 2.5"/><path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"/><path d="M15 5 5 15"/><path d="M14 17v.01"/><path d="M10 16v.01"/><path d="M13 13v.01"/><path d="M16 10v.01"/><path d="M11 20v.01"/><path d="M17 14v.01"/><path d="M20 11v.01"/></svg>Duchas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion beneficios">
+      <h2>Entrenar acompañado tiene beneficios.</h2>
+      <p class="bajada">Hay beneficios para estudiantes, jubilados y familiares. Elegí tu caso y te contamos el tuyo.</p>
+      <ul>
+        <li><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20soy%20estudiante%20y%20quiero%20saber%20qu%C3%A9%20beneficio%20tengo." target="_blank" rel="noopener">Soy estudiante <svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+        <li><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20me%20jubil%C3%A9%20y%20quiero%20saber%20qu%C3%A9%20beneficio%20tengo." target="_blank" rel="noopener">Me jubilé <svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+        <li><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20queremos%20entrenar%20en%20familia%20y%20saber%20qu%C3%A9%20beneficio%20tenemos." target="_blank" rel="noopener">Vamos en familia <svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+      </ul>
+    </section>
+
+    <section class="seccion" id="comunidad">
+      <h2>Acá entrenamos juntos.</h2>
+      <div class="mosaico">
+        <img class="m-sala" src="fotos/sala.webp" width="879" height="700" loading="lazy" alt="Tres personas entrenando con pesas en la sala de Infinite">
+        <img class="m-pasillo" src="fotos/pasillo.webp" width="879" height="1563" loading="lazy" alt="Dos personas haciendo abdominales junto a las mancuernas">
+      </div>
+      <div class="resenas">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Gimnasio%20Infinite%20Rivadavia%202771%20Santa%20Fe" target="_blank" rel="noopener"><b>5,0</b><span>Musculación en Google<u>Leer las 36 reseñas</u></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Infinite%20Training%20Irigoyen%20Freyre%202478%20Santa%20Fe" target="_blank" rel="noopener"><b>5,0</b><span>Training en Google<u>Leer las 15 reseñas</u></span></a>
+      </div>
+    </section>
+
+    <section class="seccion claro" id="contacto">
+      <div class="contacto">
+        <div data-sin-fijo>
+          <h2>¿Te sumás?</h2>
+          <form class="formulario" action="https://wa.me/5493425215873" method="get" target="_blank">
+            <input type="hidden" name="text" value="Hola Infinite, quiero reservar mi primera clase gratis.">
+            <label>Tu nombre <input type="text" name="nombre" autocomplete="given-name" maxlength="60"></label>
+            <label>Qué querés probar
+              <select name="que">
+                <option value="">Todavía no sé</option>
+                <option>Funcional</option><option>GAP</option><option>Boxeo</option><option>HIIT Training</option><option>Stretching</option><option>Ritmos Latinos</option><option>Combat Training</option><option>Express Training</option>
+                <option>Musculación</option>
+              </select>
+            </label>
+            <label>Cuándo te queda bien
+              <select name="momento">
+                <option value="">Cualquier horario</option>
+                <option value="a la mañana">A la mañana</option>
+                <option value="al mediodía o a la siesta">Al mediodía o a la siesta</option>
+                <option value="a la tarde">A la tarde</option>
+                <option value="a la noche">A la noche</option>
+              </select>
+            </label>
+            <button class="boton boton-negro" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp</button>
+            <p>Se abre WhatsApp con el mensaje listo. Solo falta que lo envíes.</p>
+          </form>
+          <p class="directo">¿Preferís escribir vos? <a href="https://wa.me/5493425215873" target="_blank" rel="noopener">342 521-5873</a> o <a href="https://www.instagram.com/infinite.gimnasio/" target="_blank" rel="noopener">@infinite.gimnasio</a> en Instagram.</p>
+        </div>
+        <div>
+          <ul class="lugares">
+            <li>
+              <div><strong>Musculación</strong>Rivadavia 2771</div>
+              <div><a class="boton boton-negro boton-chico" href="https://www.google.com/maps?q=Gimnasio%20Infinite%2C%20Rivadavia%202771%2C%20Santa%20Fe%2C%20Argentina&amp;z=17&amp;hl=es-419&amp;output=embed" target="mapa">Ver en el mapa</a><a class="boton boton-linea boton-chico" href="https://www.google.com/maps/dir/?api=1&amp;destination=Gimnasio%20Infinite%2C%20Rivadavia%202771%2C%20Santa%20Fe%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+            </li>
+            <li>
+              <div><strong>Training</strong>Irigoyen Freyre 2478</div>
+              <div><a class="boton boton-linea boton-chico" href="https://www.google.com/maps?q=Infinite%20Training%2C%20Irigoyen%20Freyre%202478%2C%20Santa%20Fe%2C%20Argentina&amp;z=17&amp;hl=es-419&amp;output=embed" target="mapa">Ver en el mapa</a><a class="boton boton-linea boton-chico" href="https://www.google.com/maps/dir/?api=1&amp;destination=Infinite%20Training%2C%20Irigoyen%20Freyre%202478%2C%20Santa%20Fe%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a></div>
+            </li>
+          </ul>
+          <div class="mapa-marco"><iframe name="mapa" title="Mapa de las sedes de Infinite" src="https://www.google.com/maps?q=Gimnasio%20Infinite%2C%20Rivadavia%202771%2C%20Santa%20Fe%2C%20Argentina&amp;z=17&amp;hl=es-419&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div>
+      <img src="logos/infinite-blanco.png" width="462" height="100" loading="lazy" alt="Infinite">
+      <p><strong>Musculación</strong><br>Rivadavia 2771<br>Lunes a viernes, 6:30 a 21:30<br>Sábados, 11 a 15</p>
+      <p><strong>Training</strong><br>Irigoyen Freyre 2478<br>Lunes a viernes, 7 a 22</p>
+      <p><strong>Escribinos</strong><br><a href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener">342 521-5873</a><br><a href="https://www.instagram.com/infinite.gimnasio/" target="_blank" rel="noopener">@infinite.gimnasio</a><br>Santa Fe, Argentina</p>
+    </div>
+    <p class="pie-base"><span>© 2026 Infinite Gimnasio · Santa Fe</span><a href="#contenido">Volver arriba ↑</a></p>
+  </footer>
+
+  <a class="fijo" href="https://wa.me/5493425215873?text=Hola%20Infinite%2C%20quiero%20reservar%20mi%20primera%20clase%20gratis." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservá tu clase gratis</a>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
